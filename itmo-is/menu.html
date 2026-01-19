@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Homie — Меню</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/app.js"></script>
+</head>
+<body class="page">
+<header class="header">
+    <div class="header__inner">
+        <div class="header__brand">
+            <img class="header__logo" src="static/img/logo.png" width="105" height="100" alt="Логотип Homie" />
+            <span class="header__title">Homie</span>
+        </div>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="index.html">главная</a></li>
+                <li class="nav__item"><a class="nav__link nav__link--active" href="menu.html">меню</a></li>
+                <li class="nav__item"><a class="nav__link" href="about.html">о нас</a></li>
+                <li class="nav__item"><a class="nav__link" href="contacts.html">контакты</a></li>
+                <li class="nav__item"><a class="nav__link" href="feedback.html">отзывы</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="content">
+    <section class="section section--products">
+        <h1 class="section__title">Наши напитки</h1>
+        <div class="gallery">
+            <figure class="gallery__item">
+                <img src="static/img/espresso.png" alt="Эспрессо">
+                <figcaption>Эспрессо — 120 ₽</figcaption>
+            </figure>
+            <figure class="gallery__item">
+                <img src="static/img/americano.png" alt="Американо">
+                <figcaption>Американо — 150 ₽</figcaption>
+            </figure>
+            <figure class="gallery__item">
+                <img src="static/img/cappuccino.png" alt="Капучино">
+                <figcaption>Капучино — 220 ₽</figcaption>
+            </figure>
+            <figure class="gallery__item">
+                <img src="static/img/latte.png" alt="Латте">
+                <figcaption>Латте — 240 ₽</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section class="section section--prices">
+        <h2 class="section__title">Цены и калорийность</h2>
+        <table class="price-table">
+            <thead>
+            <tr>
+                <th>Напиток</th>
+                <th>Размер</th>
+                <th>Цена</th>
+                <th>Калории</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr><td>Эспрессо</td><td>50 мл</td><td>120 ₽</td><td>5 ккал</td></tr>
+            <tr><td>Американо</td><td>250 мл</td><td>150 ₽</td><td>10 ккал</td></tr>
+            <tr><td>Капучино</td><td>300 мл</td><td>220 ₽</td><td>120 ккал</td></tr>
+            <tr><td>Латте</td><td>350 мл</td><td>240 ₽</td><td>160 ккал</td></tr>
+            </tbody>
+        </table>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="banner banner--footer">🎁 Спецпредложение: десерт за 1 ₽ к любому латте!</div>
+    <p class="footer__copy">
+        <strong><a href="#">www.Homie.com</a></strong>
+        <span class="footer__time">• загрузка страницы: <span data-loadtime>—</span></span>
+    </p>
+</footer>
+</body>
+</html>

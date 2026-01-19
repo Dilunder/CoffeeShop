@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Homie — Отзывы</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/app.js"></script>
+
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+    <script type="module" src="js/react/feedback-root.js"></script>
+</head>
+<body class="page">
+<header class="header">
+    <div class="header__inner">
+        <div class="header__brand">
+            <img class="header__logo" src="static/img/logo.png" width="105" height="100" alt="Логотип Homie" />
+            <span class="header__title">Homie</span>
+        </div>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="index.html">главная</a></li>
+                <li class="nav__item"><a class="nav__link" href="menu.html">меню</a></li>
+                <li class="nav__item"><a class="nav__link" href="about.html">о нас</a></li>
+                <li class="nav__item"><a class="nav__link" href="contacts.html">контакты</a></li>
+                <li class="nav__item"><a class="nav__link nav__link--active" href="feedback.html">отзывы</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="content">
+    <section class="section section--feedback">
+        <h1 class="section__title">Оставьте отзыв</h1>
+        <p class="section__lead">Ваше мнение помогает нам становиться лучше ☕</p>
+        <div id="reviews-root"></div>
+    </section>
+
+    <section class="section">
+        <h2 class="section__title">Отзывы гостей</h2>
+        <div id="local-reviews-root"></div>
+        <div id="remote-reviews-root"></div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="banner banner--footer">Спасибо за обратную связь!</div>
+    <p class="footer__copy">
+        <strong><a href="#">www.Homie.com</a></strong>
+        <span class="footer__time">• загрузка страницы: <span data-loadtime>—</span></span>
+    </p>
+</footer>
+</body>
+</html>
