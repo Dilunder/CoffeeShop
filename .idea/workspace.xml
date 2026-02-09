@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d002cc83-2e2d-4e3c-bf4d-2e0b87a529ac" name="Changes" comment="Initial commit: all other branches and commits were made in educational repo">
-      <change afterPath="$PROJECT_DIR$/itmo-is/static/img/first_example/Login.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/itmo-is/contacts.html" beforeDir="false" afterPath="$PROJECT_DIR$/itmo-is/contacts.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/itmo-is/image.png" beforeDir="false" afterPath="$PROJECT_DIR$/itmo-is/static/img/first_example/image.png" afterDir="false" />
+    <list default="true" id="d002cc83-2e2d-4e3c-bf4d-2e0b87a529ac" name="Changes" comment="small fixes made">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/itmo-is/css/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/itmo-is/css/styles.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/itmo-is/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/itmo-is/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -80,7 +79,7 @@
       <workItem from="1768856116190" duration="1418000" />
       <workItem from="1768895409464" duration="215000" />
       <workItem from="1770381159598" duration="630000" />
-      <workItem from="1770594606258" duration="1841000" />
+      <workItem from="1770594606258" duration="4439000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit: all other branches and commits were made in educational repo">
       <option name="closed" value="true" />
@@ -90,7 +89,15 @@
       <option name="project" value="LOCAL" />
       <updated>1768856366394</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="small fixes made">
+      <option name="closed" value="true" />
+      <created>1770597184175</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1770597184175</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -109,6 +116,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initial commit: all other branches and commits were made in educational repo" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initial commit: all other branches and commits were made in educational repo" />
+    <MESSAGE value="small fixes made" />
+    <option name="LAST_COMMIT_MESSAGE" value="small fixes made" />
   </component>
 </project>
