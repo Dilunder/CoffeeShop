@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d002cc83-2e2d-4e3c-bf4d-2e0b87a529ac" name="Changes" comment="Initial commit: all other branches and commits were made in educational repo">
+      <change afterPath="$PROJECT_DIR$/itmo-is/static/img/first_example/Login.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/itmo-is/contacts.html" beforeDir="false" afterPath="$PROJECT_DIR$/itmo-is/contacts.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/itmo-is/image.png" beforeDir="false" afterPath="$PROJECT_DIR$/itmo-is/static/img/first_example/image.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/itmo-is/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/itmo-is/index.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Dilunder&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Dilunder/CoffeeShop.git&quot;,
+    &quot;accountId&quot;: &quot;9a8b2eb8-2836-4db7-8b22-1814fb8617a1&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="38UZT4SjzZYgEL8zAr1CPdfelcX" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "disable.download.node.interpreter.editor.notification": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/setch/OneDrive/Рабочий стол/CoffeeShop/itmo-is/static/img/first_example",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\setch\OneDrive\Рабочий стол\CoffeeShop\itmo-is\static\img\first_example" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\setch\OneDrive\Рабочий стол\CoffeeShop\itmo-is\static\img\first_example" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-7c0b70fcd90d-JavaScript-WS-242.21829.149" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d002cc83-2e2d-4e3c-bf4d-2e0b87a529ac" name="Changes" comment="" />
+      <created>1768856115430</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768856115430</updated>
+      <workItem from="1768856116190" duration="1418000" />
+      <workItem from="1768895409464" duration="215000" />
+      <workItem from="1770381159598" duration="630000" />
+      <workItem from="1770594606258" duration="1841000" />
+    </task>
+    <task id="LOCAL-00001" summary="Initial commit: all other branches and commits were made in educational repo">
+      <option name="closed" value="true" />
+      <created>1768856366394</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1768856366394</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit: all other branches and commits were made in educational repo" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit: all other branches and commits were made in educational repo" />
+  </component>
+</project>
